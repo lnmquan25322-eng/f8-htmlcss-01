@@ -163,14 +163,30 @@ a {
 
 .clients .row-desc {
     margin-top: 23px;
+    display: flex;
+    justify-content: space-between;
 }
 
-.clients .iamges {
+.clients .images {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 96px;
+    margin-top: 70px;
 }
+
+.clients .images a {
+    display: flex;
+    align-items: center;
+    height: 90px;
+    padding: 0 42px; 
+    border-radius: 12px;
+}
+
+.clients .images a:hover {
+    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.10);
+    
+}
+
 
 /* =========== Gu8ides ================== */
 .guides {
@@ -623,7 +639,12 @@ a {
     justify-content: center;
     width: 28px;
     height: 28px;
-    border-radius: 3px;
+    border-radius: 3px; 
+    background-color: #F9F9F9;
+}
+
+.footer .social-link + .social-link {
+    margin-left: 16px;
 }
 
 .footer .social-link:hover {
